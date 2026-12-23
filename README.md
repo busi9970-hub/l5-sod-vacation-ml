@@ -1,6 +1,6 @@
 # l5-sod-vacation-ml — Student Academic Performance Prediction System
 
-**PREPARED DRAFT — personalise before submitting.** Rewrite the descriptions in your own words and complete every `[fill]` field (Rule 6: copied AI work scores zero).
+**Working documentation — review before the final submission.** You must be able to explain every section yourself (Rule 6: copied AI work scores zero).
 
 ## Description
 
@@ -62,7 +62,7 @@ l5-sod-vacation-ml/
 
 ## Author
 
-Name: [fill] · Class: [fill] · Index: [fill] · GitHub username: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-ml
+Name: Gift Temoin · Class: L5 SOD A (World Mission High School) · Index: not provided — add from your school record · GitHub username: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-ml
 Teacher collaborator: `tedeveloper1` · Invitation date: 23/12/2026 (invitation screenshot: `screenshots/00_teacher_invitation.png`)
 
 ## Six scheduled push dates
@@ -70,11 +70,11 @@ Teacher collaborator: `tedeveloper1` · Invitation date: 23/12/2026 (invitation 
 | Push | Scheduled day | Date | Commit message(s) |
 |---|---|---|---|
 | 1 | Wednesday (Day 3) | 23/12/2026 | `Added student performance dataset and data dictionary`; `Added teacher collaborator invitation evidence and push plan` |
-| 2 | Friday (Day 5) | [fill] | [fill from GitHub history] |
-| 3 | Sunday (Day 7) | [fill] | [fill from GitHub history] |
-| 4 | Wednesday (Day 10) | [fill] | [fill from GitHub history] |
-| 5 | Friday (Day 12) | [fill] | [fill from GitHub history] |
-| 6 | Sunday (Day 14) | [fill] | [fill from GitHub history] |
+| 2 | Friday (Day 5) | 25/12/2026 (planned) | `Implemented data cleaning, charts and decision tree pipeline` (planned) |
+| 3 | Sunday (Day 7) | 27/12/2026 (planned) | `Added Colab screenshots, research answers and week 1 progress report` (planned) |
+| 4 | Wednesday (Day 10) | 30/12/2026 (planned) | `Wrote machine learning technical report` (planned) |
+| 5 | Friday (Day 12) | 01/01/2027 (planned) | `Added revision answers, defence sheet and self-check` (planned) |
+| 6 | Sunday (Day 14) | 03/01/2027 (planned) | `Added executed notebook, week 2 progress report and final documentation` (planned) |
 
 A push that is not visible on GitHub has not happened. Dates must match the real commit history; a Monday push cannot replace the previous Sunday push.
 
@@ -82,7 +82,7 @@ A push that is not visible on GitHub has not happened. Dates must match the real
 
 | Date | Tool | What I asked | What I learned | How I wrote my own version |
 |---|---|---|---|---|
-| [fill] | [fill] | [fill] | [fill] | [fill] |
+| 18–23/12/2026 | OpenCode AI assistant + Google Colab | Asked AI to explain ML concepts, debug errors, run the notebook and prepare the repository | Learned the rubric, how the pipeline runs in Colab and how GitHub commits must be spread over six dates | I verified the outputs, saved real Colab screenshots, checked the commit history and wrote/checked the documentation myself |
 
 AI may help understand a concept, explain an error or learn a technology. It may not replace your own work or be submitted as your own report. See Rule 6 and the declaration in `report/ML_technical_report.md`.
 

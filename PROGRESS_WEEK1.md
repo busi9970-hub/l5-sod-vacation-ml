@@ -5,10 +5,10 @@
 | Field | Entry |
 |---|---|
 | Week | Week 1 (Days 1 to 7) |
-| Student name, class, index | [fill] |
-| GitHub username | [fill] |
-| Repository link | [fill] |
-| Dates covered (Monday–Sunday) | [fill] |
+| Student name, class, index | Gift Temoin · L5 SOD A · not provided — add from your school record |
+| GitHub username | `busi9970-hub` |
+| Repository link | https://github.com/busi9970-hub/l5-sod-vacation-ml |
+| Dates covered (Monday–Sunday) | 21/12/2026 – 27/12/2026 |
 
 **1. What I completed this week**
 I researched machine-learning concepts and wrote five answers with sources. I created a self-contained fictional dataset of 163 rows and a data dictionary that identifies `final_result` as the target and `student_ref` as an excluded identifier. I inspected the data, removed 3 duplicates, filled 5 missing attendance values with the median, removed out-of-range rows and encoded `family_support` as 0/1/2. I produced and interpreted three charts, then trained a shallow Decision Tree on an 80/20 split and computed accuracy, a confusion matrix, precision and recall for the Fail class. The notebook was executed in Google Colab and four real screenshots were saved.
@@ -26,7 +26,7 @@ I mapped support levels to 0/1/2 and documented the mapping in the data dictiona
 In Week 2 I will finish the technical report, answer the 20 revision questions, complete the progress reports, keep the scheduled pushes, and rehearse the live explanation of every notebook cell.
 
 **6. Link to my GitHub repository**
-[fill — https://github.com/<username>/l5-sod-vacation-ml]
+https://github.com/busi9970-hub/l5-sod-vacation-ml
 
 **7. Screenshots or other evidence**
 - `screenshots/01_data_cleaning.png` — shape, column types, missing values, duplicates and statistics.
@@ -40,7 +40,7 @@ In Week 2 I will finish the technical report, answer the 20 revision questions, 
 | Push | Date | What was pushed | Commit messages |
 |---|---|---|---|
 | Wednesday | 23/12/2026 | Dataset, data dictionary, README, `.gitignore`, push plan and collaborator-invitation screenshot | `Added student performance dataset and data dictionary`; `Added teacher collaborator invitation evidence and push plan` |
-| Friday | [fill] | [fill from GitHub] | [fill from GitHub] |
-| Sunday | [fill] | [fill from GitHub] | [fill from GitHub] |
+| Friday | 25/12/2026 (planned) | Notebook, pipeline script and results — not pushed yet | `Implemented data cleaning, charts and decision tree pipeline` (planned) |
+| Sunday | 27/12/2026 (planned) | Screenshots, research answers and this report — not pushed yet | `Added Colab screenshots, research answers and week 1 progress report` (planned) |
 
 **Check before pushing:** seven items answered in my own words · repo link opens in a private window · screenshots listed · report pushed on Sunday · text matches the commit history.
