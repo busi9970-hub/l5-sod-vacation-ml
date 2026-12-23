@@ -8,7 +8,7 @@ Repository: `l5-sod-vacation-ml` · owner: [your GitHub username] · collaborato
 
 | Push | Required day | Date (confirm) | Files to add | Commit message |
 |---|---|---|---|---|
-| 1 | Wednesday, Day 3 | [fill] | `.gitignore`, `README.md`, `data/students.csv`, `data/DATA_DICTIONARY.md` | `Added student performance dataset and data dictionary` |
+| 1 | Wednesday, Day 3 | **23/12/2026 — DONE** | `.gitignore`, `README.md`, `data/students.csv`, `data/DATA_DICTIONARY.md`, `PUSH_PLAN.md`, `screenshots/00_teacher_invitation.png` | `Added student performance dataset and data dictionary`; `Added teacher collaborator invitation evidence and push plan`; `Updated author details and Wednesday push evidence` |
 | 2 | Friday, Day 5 | [fill] | `notebooks/student_performance.ipynb`, `run_pipeline.py`, `report/RESULTS.md` | `Implemented data cleaning, charts and decision tree pipeline` |
 | 3 | Sunday, Day 7 | [fill] | `screenshots/*.png`, `PROGRESS_WEEK1.md`, `report/RESEARCH_ANSWERS_ML.md` | `Added Colab screenshots, research answers and week 1 progress report` |
 | 4 | Wednesday, Day 10 | [fill] | `report/ML_technical_report.md` | `Wrote machine learning technical report` |

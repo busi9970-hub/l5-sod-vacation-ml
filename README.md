@@ -62,14 +62,14 @@ l5-sod-vacation-ml/
 
 ## Author
 
-Name: [fill] · Class: [fill] · Index: [fill] · GitHub username: [fill] · Repository link: [fill]
-Teacher collaborator: `tedeveloper1` · Invitation date: [fill]
+Name: [fill] · Class: [fill] · Index: [fill] · GitHub username: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-ml
+Teacher collaborator: `tedeveloper1` · Invitation date: 23/12/2026 (invitation screenshot: `screenshots/00_teacher_invitation.png`)
 
 ## Six scheduled push dates
 
 | Push | Scheduled day | Date | Commit message(s) |
 |---|---|---|---|
-| 1 | Wednesday (Day 3) | [fill] | [fill from GitHub history] |
+| 1 | Wednesday (Day 3) | 23/12/2026 | `Added student performance dataset and data dictionary`; `Added teacher collaborator invitation evidence and push plan` |
 | 2 | Friday (Day 5) | [fill] | [fill from GitHub history] |
 | 3 | Sunday (Day 7) | [fill] | [fill from GitHub history] |
 | 4 | Wednesday (Day 10) | [fill] | [fill from GitHub history] |
