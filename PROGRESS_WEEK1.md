@@ -5,7 +5,7 @@
 | Field | Entry |
 |---|---|
 | Week | Week 1 (Days 1 to 7) |
-| Student name, class, index | Gift Temoin · L5 SOD A · not provided — add from your school record |
+| Student name, class, index | Birashoboka Gift Temoin · L5 SOD A · not provided — add from your school record |
 | GitHub username | `busi9970-hub` |
 | Repository link | https://github.com/busi9970-hub/l5-sod-vacation-ml |
 | Dates covered (Monday–Sunday) | 21/12/2026 – 27/12/2026 |

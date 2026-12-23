@@ -62,7 +62,7 @@ l5-sod-vacation-ml/
 
 ## Author
 
-Name: Gift Temoin · Class: L5 SOD A (World Mission High School) · Index: not provided — add from your school record · GitHub username: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-ml
+Name: Birashoboka Gift Temoin · Class: L5 SOD A (World Mission High School) · Index: not provided — add from your school record · GitHub username: `busi9970-hub` · Repository link: https://github.com/busi9970-hub/l5-sod-vacation-ml
 Teacher collaborator: `tedeveloper1` · Invitation date: 23/12/2026 (invitation screenshot: `screenshots/00_teacher_invitation.png`)
 
 ## Six scheduled push dates

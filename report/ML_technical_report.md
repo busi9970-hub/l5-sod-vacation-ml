@@ -7,7 +7,7 @@
 | Field | Entry |
 |---|---|
 | Project title | Student Academic Performance Prediction System |
-| Student name | Gift Temoin |
+| Student name | Birashoboka Gift Temoin |
 | Class | L5 SOD A (World Mission High School) |
 | Index number | not provided — add from your school record |
 | Module | Machine Learning |
