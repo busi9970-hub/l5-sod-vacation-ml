@@ -2,6 +2,8 @@
 
 > **Before submitting:** this is a complete, technically checked draft. Read every sentence, rewrite it in your own words, insert your real details, and complete the AI-use log honestly (Rule 6). Do not submit text you cannot explain out loud. The declaration at the end must be signed by you, not by anyone else.
 
+> **Student's handwritten pages:** five photographed handwritten pages by Birashoboka Gift Temoin (31/12/2026) are included verbatim as images in **Appendix A** at the end of this report. Their wording has not been retyped or altered.
+
 ## 1. Title page
 
 | Field | Entry |
@@ -135,3 +137,27 @@ I completed the full pipeline from research to evaluation and can now explain wh
 I declare that the project submitted is my own work. ☐ I agree · I used AI tools only to understand concepts, explain errors and learn technologies, as allowed by Rule 6, and I documented this use honestly. ☐ I agree · The GitHub history reflects my real work over the two weeks. ☐ I agree · I did not copy from a classmate, a website or a tutorial without understanding it and writing my own implementation. ☐ I agree · I used fictional student information only. ☐ I agree.
 
 Student name: ____________________  Signature: ____________________  Date: __________
+
+## Appendix A — Student's handwritten pages (31/12/2026)
+
+The five photographs below are my own handwritten work for the Machine Learning project, taken on 31/12/2026. They are embedded without editing so that the original handwriting, any corrections and my signature/date (where written) remain visible as Rule 6 evidence.
+
+**Figure A1.** Handwritten page 1 of 5 — original photo `20261231_142321.jpg`, saved as `report/handwritten/handwritten_page_1.jpg`.
+
+![Handwritten page 1 of 5](handwritten/handwritten_page_1.jpg)
+
+**Figure A2.** Handwritten page 2 of 5 — original photo `20261231_142358.jpg`, saved as `report/handwritten/handwritten_page_2.jpg`.
+
+![Handwritten page 2 of 5](handwritten/handwritten_page_2.jpg)
+
+**Figure A3.** Handwritten page 3 of 5 — original photo `20261231_142405.jpg`, saved as `report/handwritten/handwritten_page_3.jpg`.
+
+![Handwritten page 3 of 5](handwritten/handwritten_page_3.jpg)
+
+**Figure A4.** Handwritten page 4 of 5 — original photo `20261231_142410.jpg`, saved as `report/handwritten/handwritten_page_4.jpg`.
+
+![Handwritten page 4 of 5](handwritten/handwritten_page_4.jpg)
+
+**Figure A5.** Handwritten page 5 of 5 — original photo `20261231_142416.jpg`, saved as `report/handwritten/handwritten_page_5.jpg`.
+
+![Handwritten page 5 of 5](handwritten/handwritten_page_5.jpg)

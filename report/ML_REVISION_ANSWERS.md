@@ -2,6 +2,8 @@
 
 **Study material — PREPARED DRAFT.** Answer the questions first without looking, then compare with these model answers, then mark yourself honestly using the green/yellow/red table at the end. Rewrite any answer you cannot explain in your own words.
 
+**Student's handwritten work (31/12/2026):** five photographed handwritten pages are included verbatim in `report/ML_technical_report.md` → Appendix A (`report/handwritten/handwritten_page_1.jpg` to `handwritten_page_5.jpg`).
+
 ## Theoretical questions (10)
 
 **T1. Define machine learning in your own words. [Basic]**

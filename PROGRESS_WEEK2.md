@@ -34,6 +34,7 @@ https://github.com/busi9970-hub/l5-sod-vacation-ml
 - `screenshots/03_model_training.png` — features, target and 128/32 split.
 - `screenshots/04_evaluation.png` — accuracy, confusion matrix, precision and recall.
 - `notebooks/student_performance_executed.ipynb` — executed notebook with saved outputs.
+- `report/handwritten/handwritten_page_1.jpg` to `handwritten_page_5.jpg` — five photographed handwritten pages from 31/12/2026, embedded in `report/ML_technical_report.md` Appendix A without editing.
 
 **Evidence of the weekly pushes** (copy the real dates and messages from `git log --oneline`)
 
