@@ -40,7 +40,8 @@ https://github.com/busi9970-hub/l5-sod-vacation-ml
 | Push | Date | What was pushed | Commit messages |
 |---|---|---|---|
 | Wednesday | 23/12/2026 | Dataset, data dictionary, README, `.gitignore`, push plan and collaborator-invitation screenshot | `Added student performance dataset and data dictionary`; `Added teacher collaborator invitation evidence and push plan` |
-| Friday | 25/12/2026 (planned) | Notebook, pipeline script and results — not pushed yet | `Implemented data cleaning, charts and decision tree pipeline` (planned) |
-| Sunday | 27/12/2026 (planned) | Screenshots, research answers and this report — not pushed yet | `Added Colab screenshots, research answers and week 1 progress report` (planned) |
+| Friday | 25/12/2026 | No push on this date | — |
+| Sunday | 27/12/2026 | No push on this date | — |
+| Thursday | 31/12/2026 | Clean and executed notebooks; research, revision and defence answers; self-check | `Added clean and executed Colab notebooks with saved outputs`; `Added ML research answers, revision answers, defence sheet and self-check` |
 
 **Check before pushing:** seven items answered in my own words · repo link opens in a private window · screenshots listed · report pushed on Sunday · text matches the commit history.

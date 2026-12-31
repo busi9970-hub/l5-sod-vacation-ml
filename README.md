@@ -70,13 +70,13 @@ Teacher collaborator: `tedeveloper1` · Invitation date: 23/12/2026 (invitation 
 | Push | Scheduled day | Date | Commit message(s) |
 |---|---|---|---|
 | 1 | Wednesday (Day 3) | 23/12/2026 | `Added student performance dataset and data dictionary`; `Added teacher collaborator invitation evidence and push plan` |
-| 2 | Friday (Day 5) | 25/12/2026 (planned) | `Implemented data cleaning, charts and decision tree pipeline` (planned) |
-| 3 | Sunday (Day 7) | 27/12/2026 (planned) | `Added Colab screenshots, research answers and week 1 progress report` (planned) |
-| 4 | Wednesday (Day 10) | 30/12/2026 (planned) | `Wrote machine learning technical report` (planned) |
-| 5 | Friday (Day 12) | 01/01/2027 (planned) | `Added revision answers, defence sheet and self-check` (planned) |
-| 6 | Sunday (Day 14) | 03/01/2027 (planned) | `Added executed notebook, week 2 progress report and final documentation` (planned) |
+| 2 | (pushed 31/12) | 31/12/2026 — DONE | `Added clean and executed Colab notebooks with saved outputs` |
+| 3 | (pushed 31/12) | 31/12/2026 — DONE | `Added ML research answers, revision answers, defence sheet and self-check` |
+| 4 | Wednesday (Day 10) | 30/12/2026 — no push | — |
+| 5 | Friday (Day 12) | 01/01/2027 (planned) | Student own-words rewrite and signed declaration (planned) |
+| 6 | Sunday (Day 14) | 03/01/2027 (planned) | Final student-signed submission update (planned) |
 
-A push that is not visible on GitHub has not happened. Dates must match the real commit history; a Monday push cannot replace the previous Sunday push.
+Scheduled dates 25/12/2026, 27/12/2026 and 30/12/2026 had **no commits** — the work was pushed on 31/12/2026 instead. This is recorded honestly here; dates must match `git log --oneline` and must not be back-dated. Remaining planned final push: **Sun 03/01/2027 (Day 14)** for the student's own-words rewrite, index number and signed honesty declaration.
 
 ## AI-use log
 

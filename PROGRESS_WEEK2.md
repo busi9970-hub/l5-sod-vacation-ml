@@ -39,8 +39,8 @@ https://github.com/busi9970-hub/l5-sod-vacation-ml
 
 | Push | Date | What was pushed | Commit messages |
 |---|---|---|---|
-| Wednesday | 30/12/2026 (planned) | Technical report — not pushed yet | `Wrote machine learning technical report` (planned) |
-| Friday | 01/01/2027 (planned) | Revision answers, defence sheet and self-check — not pushed yet | `Added revision answers, defence sheet and self-check` (planned) |
-| Sunday | 03/01/2027 (planned) | Executed notebook, this report and final docs — not pushed yet | `Added executed notebook, week 2 progress report and final documentation` (planned) |
+| Wednesday | 30/12/2026 | No push on this date | — |
+| Thursday | 31/12/2026 | Technical report (pushed Wed 23/12), plus notebooks and documentation | `Added clean and executed Colab notebooks with saved outputs`; `Added ML research answers, revision answers, defence sheet and self-check` |
+| Friday / Sunday | 01/01/2027 / 03/01/2027 (planned) | Student's own-words rewrite and signed declaration | (planned) |
 
 **Final checklist:** notebook runs without errors · README and report up to date · six pushes on the scheduled dates · two progress reports match history · teacher is a collaborator · screenshots saved · honesty declaration signed by me · I can explain every line and make a small change on request.
